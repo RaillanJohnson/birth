@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Surprise — Anniversaire & Saint‑Valentin</title>
+  <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+  <audio id="bgMusic" loop muted>
+    <source src="Ed_Sheeran_-_Perfect__Official_Music_Video_(256k).mp3" type="audio/mpeg">
+  </audio>
+  
+  <button id="musicBtn" class="music-btn" aria-label="Activer/Désactiver la musique" title="🔊 Musique">🔇</button>
+
+  <div class="overlay" id="overlay">
+    <div class="card" role="dialog" aria-labelledby="surpriseTitle">
+      <h1 id="surpriseTitle">Surprise !</h1>
+      <p>Un cadeau spécial pour toi, Kimora — ouvre quand tu te sens prête à découvrir ce que j'ai préparé.</p>
+      <button id="startBtn" class="btn" aria-label="Commencer la surprise">Commencer</button>
+    </div>
+  </div>
+
+  <div id="fallingHearts" class="falling-hearts" aria-hidden="true"></div>
+
+  <main id="main" class="hidden">
+    <section id="anniv" class="panel hidden-panel" aria-labelledby="annivTitle">
+      <h2 id="annivTitle" class="title">Joyeux anniversaire</h2>
+      <div id="birthdayAnim" class="birthday-anim" aria-hidden="true"></div>
+      <p id="annivText" class="touching" aria-live="polite"></p>
+      <div id="choice" class="choice hidden">
+          <p class="choice-q">Tu crois toujours en moi, Kimora ?</p>
+        <div class="choice-buttons" id="choiceButtons">
+          <button id="choiceYes" class="btn">Oui</button>
+          <button id="choiceNo" class="btn outline">Non</button>
+        </div>
+      </div>
+      <div id="noResponseMsg" class="no-msg hidden">
+        <p>moi je ne t'ai pas oublié mais je sais que tu bluf 😂. C'est vrai non ?</p>
+        <button id="backBtn" class="btn" aria-label="Revenir à la décision">Revenir à la question</button>
+      </div>
+    </section>
+
+    <section id="valentine" class="panel hidden-panel" aria-labelledby="valTitle">
+      <h2 id="valTitle" class="title">Bonne Saint‑Valentin ❤️</h2>
+      <div id="hearts" class="hearts" aria-hidden="true"></div>
+      <p id="valText" class="romantic" aria-live="polite"></p>
+      <div class="controls">
+        <button id="loveBtn" class="btn outline" aria-pressed="false">Révéler mon amour</button>
+        <button id="replayBtn" class="btn" aria-label="Rejouer la surprise">Rejouer</button>
+      </div>
+      <div id="loveMsg" class="love-msg hidden">Kimora, je t'aime plus que tout au monde — tu es le sommet absolu de ma vie romantique et spirituelle. Tu es mon bonheur. ❤️</div>
+
+      <div id="timeQuestion" class="time-question hidden" aria-live="polite">
+        <p class="time-q">Tu sais combien de temps nous sommes ensemble ? ⏳</p>
+        <div class="time-controls">
+          <button id="timeYes" class="btn">Oui</button>
+          <button id="timeNo" class="btn outline">Non</button>
+        </div>
+        <div id="timeResp" class="time-response hidden">Haha moi aussi je ne sais pas trop le compte exact, mais je sais que chaque seconde avec toi vaut mille souvenirs. On a tellement à vivre ensemble encore ! 🎉❤️</div>
+      </div>
+    </section> 
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
